@@ -34,7 +34,8 @@ And here it goes a complete list of parameters with thorough description.
 ### Parameters
 
 **_PDOStatement_ $executed_pdo_statement**  
-The [_PDOStatement_ object](http://php.net/manual/en/class.pdostatement.php) returned by `query()` method,  
+The [_PDOStatement_ object](http://php.net/manual/en/class.pdostatement.php)
+returned by `query()` method,  
 or _PDOStatement_ object with prepared query on which `execute()` method was called.  
 This is the only required parameter.
 
