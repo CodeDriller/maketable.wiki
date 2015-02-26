@@ -39,13 +39,13 @@ returned by `query()` method,
 or _PDOStatement_ object with prepared query on which `execute()` method was called.  
 This is the only required parameter.
 
-**_mixed_ $column_headers**  
+**_array_ or _boolean_ $column_headers**  
 A string array containing headers for table columns.
 If _$column_headers_ parameter is set to `true` (the default),
 then the function will try to get column headers from _PDOStatement_ object.  
 To omit headers row completely set _$column_headers_ to `false`.
 
-**_mixed_ $column_align**  
+**_array_ or _boolean_ $column_align**  
 A string array containing text alignment directives for table columns that will be added
 in _style_ attribute to every cell.
 Allowed values for array elements are `'left'`, `'right'` and `'center'`.
@@ -80,7 +80,7 @@ Default is empty string (attribute _style_ will not be added).
 Table caption.  
 Default is empty string (no caption will be added).
 
-**_mixed_ $column_classes**  
+**_array_ or _boolean_ $column_classes**  
 A string array containing classes that will be added to every cell in every column:
 first element of array to the cells of first column, second element of array
 to the cells of second column, etc.  
@@ -93,7 +93,7 @@ a browser to use different colors for odd and even rows, if table style has such
 If _$even_row_class_ parameter is set to `true`, class `tinted` will be added.  
 Default is empty string (no class).
 
-**_mixed_ $column_footers**  
+**_array_ or _boolean_ $column_footers**  
 A string array containing labels for table footer columns and optionally
 functions to calculate the numeric values, e.g., `array('Total: SUM()', 'Average: AVG()')`.  
 Allowed functions are: `SUM()`, `AVG()`, `MIN()`, `MAX()`, `COUNT()`.
